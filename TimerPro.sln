@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimerPro", "TimerPro.csproj", "{314078EE-4917-4CE1-A18C-59E4020DFAE9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{314078EE-4917-4CE1-A18C-59E4020DFAE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{314078EE-4917-4CE1-A18C-59E4020DFAE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{314078EE-4917-4CE1-A18C-59E4020DFAE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{314078EE-4917-4CE1-A18C-59E4020DFAE9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
